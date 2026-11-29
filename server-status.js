@@ -108,6 +108,9 @@
 
         if (online) return lastResult;
       } catch (error) {
+        // Keep a definite answer (e.g. "Offline" from the domain) over a failed check of a later endpoint.
+        if (lastResult && lastResult.state !== null) continue;
+
         lastResult = {
           state: null,
           online: false,
@@ -180,7 +183,22 @@
     el.textContent = "Status checks use the public Minecraft server status API.";
   }
 
+  let refreshing = false;
+
   async function refreshStatus() {
+    // A check can take up to 2 x TIMEOUT_MS (16s), longer than REFRESH_MS, so skip a refresh
+    // while the previous one is still running instead of letting results arrive out of order.
+    if (refreshing) return;
+    refreshing = true;
+
+    try {
+      await updateStatus();
+    } finally {
+      refreshing = false;
+    }
+  }
+
+  async function updateStatus() {
     const [java, bedrock] = await Promise.all([
       getServerStatus(SERVERS.java),
       getServerStatus(SERVERS.bedrock),
