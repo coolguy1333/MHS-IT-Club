@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "bootstrap-sha": "f0ef6484da90d3ced554356f0782cc0617ee1ae7",
+  "include-component-in-tag": false,
+  "include-v-in-tag": true,
+  "initial-version": "1.0.0",
+  "packages": {
+    ".": {
+      "release-type": "simple",
+      "package-name": "MHS-IT-Club",
+      "version-file": "VERSION",
+      "changelog-path": "CHANGELOG.md"
+    }
+  }
+}
