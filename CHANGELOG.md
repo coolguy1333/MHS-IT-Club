@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.0](https://github.com/coolguy1333/MHS-IT-Club/compare/v1.0.1...v1.1.0) (2026-11-29)
+
+
+### Features
+
+* phone layout and smaller images ([2c7d78d](https://github.com/coolguy1333/MHS-IT-Club/commit/2c7d78dd613a0e6b3a49971537f1757e29a4d2e7))
+* use the full screen width on phones ([aa90ec7](https://github.com/coolguy1333/MHS-IT-Club/commit/aa90ec713f5b612db8a3d047816f6329a6772106))
+
+
+### Performance Improvements
+
+* shrink the header logo and tab icon ([e570e6e](https://github.com/coolguy1333/MHS-IT-Club/commit/e570e6e29f4588180b584a1bc4e5d6f92b2995f0))
+
 ## [1.0.1](https://github.com/coolguy1333/MHS-IT-Club/compare/v1.0.0...v1.0.1) (2026-11-29)
 
 
