@@ -112,7 +112,7 @@ p { margin: 0 0 1em; }
 /* Server details */
 .server-addresses {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
   gap: 12px;
   margin: 16px 0;
 }
@@ -151,7 +151,7 @@ p { margin: 0 0 1em; }
 /* Status */
 .status-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
   gap: 12px;
   margin-top: 10px;
 }
@@ -204,7 +204,7 @@ p { margin: 0 0 1em; }
 /* Split */
 .split {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
   gap: 12px;
   margin-top: 12px;
 }
