@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.1.1](https://github.com/coolguy1333/MHS-IT-Club/compare/v1.1.0...v1.1.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* replace personal email with routing address ([68a7c69](https://github.com/coolguy1333/MHS-IT-Club/commit/68a7c698bf6308d6475380ab906c6d488a4b337b))
+* replace personal email with routing address ([babfa1c](https://github.com/coolguy1333/MHS-IT-Club/commit/babfa1c4b51c46e046946f76b415e3194c70c696))
+* show the club's routing address as the contact email ([ddbbb8e](https://github.com/coolguy1333/MHS-IT-Club/commit/ddbbb8e3b3b9dd3e48499d4ca21b7c2774dcd63a))
+
 ## [1.1.0](https://github.com/coolguy1333/MHS-IT-Club/compare/v1.0.1...v1.1.0) (2026-11-29)
 
 
