@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.2](https://github.com/coolguy1333/MHS-IT-Club/compare/v1.1.1...v1.1.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* remove owner-specific setup details ([9fb62d2](https://github.com/coolguy1333/MHS-IT-Club/commit/9fb62d24da0a674932bfe5f7a01cf38140622166))
+* remove owner-specific setup details ([4e93b8b](https://github.com/coolguy1333/MHS-IT-Club/commit/4e93b8b447966457bc8da9f7b74d415625cee53d))
+
 ## [1.1.1](https://github.com/coolguy1333/MHS-IT-Club/compare/v1.1.0...v1.1.1) (2026-12-14)
 
 
