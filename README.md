@@ -19,7 +19,7 @@ folder) with its history.
 The site is hosted by [WebManager](https://github.com/coolguy1333/WebManager):
 
 1. In WebManager, press **New site** and paste
-   `https://github.com/coolguy1333/MHS-IT-Club.git` (branch `main`).
+   `https://github.com/mhsit-club/MHS-IT-Club.git` (branch `main`).
 2. WebManager finds `index.html` at the repository root; keep that as the
    folder to deploy.
 3. Name the site, pick its subdomain and domain, and under **More options**
