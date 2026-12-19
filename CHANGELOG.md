@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.3](https://github.com/mhsit-club/MHS-IT-Club/compare/v1.1.2...v1.1.3) (2026-12-19)
+
+
+### Bug Fixes
+
+* point repository links at the new organization ([921aa50](https://github.com/mhsit-club/MHS-IT-Club/commit/921aa50f52568b914db2e7dfbf25d80a621420af))
+* point repository links at the new organization ([b794c0c](https://github.com/mhsit-club/MHS-IT-Club/commit/b794c0c34f174e1849080c8d7657f4d9a41634a6))
+
 ## [1.1.2](https://github.com/coolguy1333/MHS-IT-Club/compare/v1.1.1...v1.1.2) (2026-12-15)
 
 
